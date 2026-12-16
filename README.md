@@ -14,15 +14,15 @@
 
 </div>
 
-## Hello, I'm Ömer 👋
+## Hey, I'm Ömer 👋
 
-I design and build thoughtful digital products where **code, artificial intelligence and product design** meet.
+I’m a developer and product builder exploring the intersection of **software, artificial intelligence and thoughtful design**.
 
-My goal is simple: turn a good idea into a fast, clear and memorable product. I care about polished interfaces, useful automation and the tiny details that make software feel effortless.
+I learn by building real projects and turning good ideas into useful, clear and memorable products. I care about polished interfaces, practical automation and the details that make software feel effortless.
 
 ```ts
 const omer = {
-  role: ["Full-Stack Developer", "Product Designer"],
+  role: ["Developer", "Product Builder"],
   focus: ["AI Products", "Web Apps", "Creative Tools"],
   currentlyBuilding: "TasarikAI",
   motto: "Design with intent. Build with curiosity.",
